@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Math Templates Assignment</title>
+<style>
+  .box1, .box2, .box3, .box4, .box5, .highlight-box, .fraction-box, .power-box {
+    border: 1px solid #444;
+    padding: 8px;
+    margin: 5px 0;
+    border-radius: 5px;
+  }
+  .highlight-box {
+    background-color: #ffff99;
+    font-weight: bold;
+  }
+  .fraction-box, .power-box {
+    background-color: #f0f0f0;
+  }
+</style>
+</head>
+<body>
+
+<h2>Template 1 — Problem A (Pythagorean triplet)</h2>
+<div class="box1">In a right triangle, the hypotenuse is 25 and one leg is 7. Find the other leg.</div>
+<div class="box2">Hypotenuse c = 25, leg a = 7, find b.</div>
+<div class="box3">a² + b² = c²</div>
+<div class="box4">7² + b² = 25²</div>
+<div class="box5">
+  7² = 49<br>
+  25² = 625<br>
+  b² = 625 - 49 = 576<br>
+  b = √576 = 24
+</div>
+<div class="highlight-box">The other leg b = 24. (Triangle is 7, 24, 25)</div>
+
+<hr>
+
+<h2>Template 1 — Problem B (Right triangle check)</h2>
+<div class="box1">Determine whether a triangle with sides 9, 12 and 15 is right-angled.</div>
+<div class="box2">Sides: 9, 12, 15</div>
+<div class="box3">Check if 9² + 12² = 15²</div>
+<div class="box4">81 + 144 = 225</div>
+<div class="box5">81 + 144 = 225 and 15² = 225</div>
+<div class="highlight-box">Yes — 9² + 12² = 15². The triangle is right-angled.</div>
+
+<hr>
+
+<h2>Template 2 — Problem C (Find rate from amount)</h2>
+<div class="box1">A sum of ₹5000 amounts to ₹6050 in 2 years at compound interest. Find the annual rate of interest.</div>
+<div class="box2">P = 5000, A = 6050, n = 2 years</div>
+<div class="box3">A = P(1 + r)^n</div>
+<div class="fraction-box">A / P = 6050 / 5000 = 121 / 100 = 1.21</div>
+<div class="power-box">
+  (1 + r)^2 = 1.21<br>
+  1 + r = √1.21 = 1.1<br>
+  r = 1.1 - 1 = 0.1
+</div>
+<div class="highlight-box">r = 0.10 = 10% per annum</div>
+
+<hr>
+
+<h2>Template 2 — Problem D (Compute amount)</h2>
+<div class="box1">Find the amount after 3 years on a principal of ₹8000 at 6% interest compounded annually.</div>
+<div class="box2">P = 8000, r = 6% = 0.06, n = 3</div>
+<div class="box3">A = P(1 + r)^n</div>
+<div class="power-box">A = 8000(1.06)^3</div>
+<div class="box5">
+  (1.06)^2 = 1.1236<br>
+  (1.06)^3 = 1.1236 × 1.06 = 1.191016<br>
+  A = 8000 × 1.191016 = 9528.128
+</div>
+<div class="highlight-box">A = ₹9528.13 (rounded to two decimal places)</div>
+
+</body>
+</html>
